@@ -106,10 +106,50 @@ def card(t, name, desc, tags):
 '''
 
 
+WORKING = [
+    ("rendering-from-scratch", "a ray tracer first, then a rasterizer"),
+    ("transformer-from-scratch", "autograd first, then a small GPT"),
+    ("rag-from-scratch", "retrieval-augmented generation, one piece at a time"),
+]
+
+
+def working(t):
+    w, row, pad = 900, 40, 14
+    h = pad * 2 + row * len(WORKING)
+    rows = []
+    for i, (name, note) in enumerate(WORKING):
+        cy = pad + row * i + row / 2
+        if i:
+            rows.append(f'<line x1="24" x2="{w - 24}" y1="{pad + row * i}" y2="{pad + row * i}" '
+                        f'stroke="{t["border"]}" stroke-dasharray="2 4"/>')
+        # A solid dot plus a ring that keeps expanding and fading: "live" status.
+        # Staggered delays so the three rows don't pulse in lockstep.
+        rows.append(
+            f'<circle class="ring" style="animation-delay:{i * 0.7:.1f}s" cx="36" cy="{cy}" r="5" '
+            f'fill="none" stroke="{t["accent"]}" stroke-width="1.5"/>'
+            f'<circle cx="36" cy="{cy}" r="4" fill="{t["accent"]}"/>'
+            f'<text x="56" y="{cy + 5}" class="n">{escape(name)}</text>'
+            f'<text x="300" y="{cy + 5}" class="d">{escape(note)}</text>')
+    return f'''<svg xmlns="http://www.w3.org/2000/svg" width="{w}" height="{h}" viewBox="0 0 {w} {h}">
+<style>
+  .n {{ font: 600 14px {MONO}; fill: {t["text"]}; }}
+  .d {{ font: 400 15px {FONT}; fill: {t["muted"]}; }}
+  .ring {{ transform-box: fill-box; transform-origin: center; opacity: 0;
+           animation: ping 2.1s ease-out infinite; }}
+  @keyframes ping {{ 0% {{ opacity: .8; transform: scale(.8); }} 80%, 100% {{ opacity: 0; transform: scale(2.4); }} }}
+  @media (prefers-reduced-motion: reduce) {{ .ring {{ animation: none; }} }}
+</style>
+<rect x="0.5" y="0.5" width="{w - 1}" height="{h - 1}" rx="14" fill="{t["bg"]}" stroke="{t["border"]}"/>
+{chr(10).join(rows)}
+</svg>
+'''
+
+
 def main():
     OUT.mkdir(exist_ok=True)
     for mode, t in THEMES.items():
         (OUT / f"banner-{mode}.svg").write_text(banner(t))
+        (OUT / f"working-{mode}.svg").write_text(working(t))
         for name, desc, tags in CARDS:
             (OUT / f"card-{name.lower()}-{mode}.svg").write_text(card(t, name, desc, tags))
 

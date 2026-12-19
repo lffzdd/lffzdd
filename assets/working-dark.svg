@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="148" viewBox="0 0 900 148">
+<style>
+  .n { font: 600 14px ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; fill: #e6edf3; }
+  .d { font: 400 15px -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif; fill: #8b949e; }
+  .ring { transform-box: fill-box; transform-origin: center; opacity: 0;
+           animation: ping 2.1s ease-out infinite; }
+  @keyframes ping { 0% { opacity: .8; transform: scale(.8); } 80%, 100% { opacity: 0; transform: scale(2.4); } }
+  @media (prefers-reduced-motion: reduce) { .ring { animation: none; } }
+</style>
+<rect x="0.5" y="0.5" width="899" height="147" rx="14" fill="#161b22" stroke="#30363d"/>
+<circle class="ring" style="animation-delay:0.0s" cx="36" cy="34.0" r="5" fill="none" stroke="#2dd4bf" stroke-width="1.5"/><circle cx="36" cy="34.0" r="4" fill="#2dd4bf"/><text x="56" y="39.0" class="n">rendering-from-scratch</text><text x="300" y="39.0" class="d">a ray tracer first, then a rasterizer</text>
+<line x1="24" x2="876" y1="54" y2="54" stroke="#30363d" stroke-dasharray="2 4"/>
+<circle class="ring" style="animation-delay:0.7s" cx="36" cy="74.0" r="5" fill="none" stroke="#2dd4bf" stroke-width="1.5"/><circle cx="36" cy="74.0" r="4" fill="#2dd4bf"/><text x="56" y="79.0" class="n">transformer-from-scratch</text><text x="300" y="79.0" class="d">autograd first, then a small GPT</text>
+<line x1="24" x2="876" y1="94" y2="94" stroke="#30363d" stroke-dasharray="2 4"/>
+<circle class="ring" style="animation-delay:1.4s" cx="36" cy="114.0" r="5" fill="none" stroke="#2dd4bf" stroke-width="1.5"/><circle cx="36" cy="114.0" r="4" fill="#2dd4bf"/><text x="56" y="119.0" class="n">rag-from-scratch</text><text x="300" y="119.0" class="d">retrieval-augmented generation, one piece at a time</text>
+</svg>

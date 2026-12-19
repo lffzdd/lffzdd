@@ -52,6 +52,4 @@
 
 ### Working on
 
-- **rendering-from-scratch**: a ray tracer first, then a rasterizer
-- **transformer-from-scratch**: autograd first, then a small GPT
-- **rag-from-scratch**: retrieval-augmented generation, one piece at a time
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/working-dark.svg"><img src="assets/working-light.svg" alt="Working on: rendering-from-scratch, a ray tracer first, then a rasterizer. transformer-from-scratch, autograd first, then a small GPT. rag-from-scratch, retrieval-augmented generation, one piece at a time."></picture>
