@@ -10,6 +10,7 @@ These are my projects and study notes, grouped by field.
 | Project | Description |
 |---|---|
 | [wright](https://github.com/lffzdd/wright) | A coding agent for the terminal, built on native function calling, with file, shell, web, MCP tools, skills and sub-agents |
+| [MangaTranslator](https://github.com/lffzdd/MangaTranslator) | A desktop workspace for translating manga: Tauri + React UI on a local image-processing pipeline, with project management and CBZ/EPUB import |
 | [ClipboardMate](https://github.com/lffzdd/ClipboardMate) | A lightweight macOS clipboard history manager with a sequential paste queue |
 
 ### 🖥 Systems
