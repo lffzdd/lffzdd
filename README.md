@@ -17,7 +17,7 @@
 <details>
 <summary><b>Systems</b> &nbsp;<sub>Compiler · ProxyWebServer · CS · CSAPP-Lab</sub></summary>
 
-- **[Compiler](https://github.com/lffzdd/Compiler)** A small C compiler written in C. Lexer, parser and semantic analysis work; IR generation is in progress. `C`
+- **[Compiler](https://github.com/lffzdd/Compiler)** A small C compiler written in C. IR generation is in progress. `C`
 - **[ProxyWebServer](https://github.com/lffzdd/ProxyWebServer)** An HTTP/HTTPS proxy in C, one thread and one epoll loop. `C` `epoll`
 - **[CS](https://github.com/lffzdd/CS)** My exercises and notes while reading CS:APP, chapter by chapter. `C`
 - **[CSAPP-Lab](https://github.com/lffzdd/CSAPP-Lab)** CS:APP labs. Bomb Lab is done. `x86-64` `gdb`
@@ -26,14 +26,14 @@
 <details>
 <summary><b>Machine learning</b> &nbsp;<sub>DuckNet</sub></summary>
 
-- **[DuckNet](https://github.com/lffzdd/DuckNet)** DUCK-Net reimplemented in Keras for polyp segmentation on Kvasir-SEG. `Python` `Keras`
+- **[DuckNet](https://github.com/lffzdd/DuckNet)** DUCK-Net in Keras for polyp segmentation on Kvasir-SEG. `Python` `Keras`
 
 </details>
 <details>
 <summary><b>Web</b> &nbsp;<sub>JSLearn · PsychTest</sub></summary>
 
 - **[JSLearn](https://github.com/lffzdd/JSLearn)** Notes and practice code from learning JavaScript and Node.js. `JavaScript` `Node.js`
-- **[PsychTest](https://github.com/lffzdd/PsychTest)** My undergraduate thesis, a Flask site for taking psychological questionnaires. `Python` `Flask`
+- **[PsychTest](https://github.com/lffzdd/PsychTest)** My undergraduate thesis, a Flask site for psychological tests. `Python` `Flask`
 
 </details>
 <details>
