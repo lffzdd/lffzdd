@@ -47,9 +47,10 @@ def banner(t):
         inset = i * 6
         lw = 300 - 2 * inset
         op = 0.22 + 0.055 * i
+        top = ' class="top"' if i == len(LAYERS) - 1 else ""
         layers.append(
             f'<g class="layer" style="animation-delay:{0.15 + i * 0.18:.2f}s">'
-            f'<rect x="{x0 + inset}" y="{y}" width="{lw}" height="{lh}" rx="5" '
+            f'<rect{top} x="{x0 + inset}" y="{y}" width="{lw}" height="{lh}" rx="5" '
             f'fill="{t["accent"]}" fill-opacity="{min(op, 0.9):.2f}"/>'
             f'<text x="{x0 + 150}" y="{y + 14}" text-anchor="middle" class="lt">'
             f'{escape(name)}</text></g>')
@@ -60,9 +61,15 @@ def banner(t):
   .lt {{ font: 600 11.5px {MONO}; fill: {t["text"]}; }}
   .layer {{ animation: rise .5s ease-out backwards; }}
   @keyframes rise {{ from {{ opacity: 0; transform: translateY(10px); }} to {{ opacity: 1; transform: none; }} }}
+  /* After the stack is built, the top layer keeps breathing: still being built. */
+  .top {{ animation: breathe 2.6s ease-in-out {0.15 + len(LAYERS) * 0.18 + 0.3:.2f}s infinite alternate; }}
+  @keyframes breathe {{ from {{ fill-opacity: .6; }} to {{ fill-opacity: .85; }} }}
+  .cur {{ font-weight: 300; fill: {t["accent"]}; animation: blink 1.1s steps(1) infinite; }}
+  @keyframes blink {{ 50% {{ fill-opacity: 0; }} }}
+  @media (prefers-reduced-motion: reduce) {{ .layer, .top, .cur {{ animation: none; }} }}
 </style>
 <rect x="0.5" y="0.5" width="{w - 1}" height="{h - 1}" rx="14" fill="{t["bg"]}" stroke="{t["border"]}"/>
-<text x="44" y="108" class="h">lffzdd</text>
+<text x="44" y="108" class="h">lffzdd<tspan class="cur" dx="4">_</tspan></text>
 <text x="46" y="146" class="s">I learn a thing by building it:</text>
 <text x="46" y="170" class="s">a C compiler, an epoll proxy, a coding agent.</text>
 {chr(10).join(layers)}

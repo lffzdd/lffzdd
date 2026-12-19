@@ -5,9 +5,15 @@
   .lt { font: 600 11.5px ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; fill: #1f2328; }
   .layer { animation: rise .5s ease-out backwards; }
   @keyframes rise { from { opacity: 0; transform: translateY(10px); } to { opacity: 1; transform: none; } }
+  /* After the stack is built, the top layer keeps breathing: still being built. */
+  .top { animation: breathe 2.6s ease-in-out 1.89s infinite alternate; }
+  @keyframes breathe { from { fill-opacity: .6; } to { fill-opacity: .85; } }
+  .cur { font-weight: 300; fill: #0f766e; animation: blink 1.1s steps(1) infinite; }
+  @keyframes blink { 50% { fill-opacity: 0; } }
+  @media (prefers-reduced-motion: reduce) { .layer, .top, .cur { animation: none; } }
 </style>
 <rect x="0.5" y="0.5" width="899" height="239" rx="14" fill="#f6f8fa" stroke="#d0d7de"/>
-<text x="44" y="108" class="h">lffzdd</text>
+<text x="44" y="108" class="h">lffzdd<tspan class="cur" dx="4">_</tspan></text>
 <text x="46" y="146" class="s">I learn a thing by building it:</text>
 <text x="46" y="170" class="s">a C compiler, an epoll proxy, a coding agent.</text>
 <g class="layer" style="animation-delay:0.15s"><rect x="560" y="196" width="300" height="20" rx="5" fill="#0f766e" fill-opacity="0.22"/><text x="710" y="210" text-anchor="middle" class="lt">bits &amp; gates</text></g>
@@ -17,5 +23,5 @@
 <g class="layer" style="animation-delay:0.87s"><rect x="584" y="96" width="252" height="20" rx="5" fill="#0f766e" fill-opacity="0.44"/><text x="710" y="110" text-anchor="middle" class="lt">networking</text></g>
 <g class="layer" style="animation-delay:1.05s"><rect x="590" y="71" width="240" height="20" rx="5" fill="#0f766e" fill-opacity="0.49"/><text x="710" y="85" text-anchor="middle" class="lt">compilers</text></g>
 <g class="layer" style="animation-delay:1.23s"><rect x="596" y="46" width="228" height="20" rx="5" fill="#0f766e" fill-opacity="0.55"/><text x="710" y="60" text-anchor="middle" class="lt">neural nets</text></g>
-<g class="layer" style="animation-delay:1.41s"><rect x="602" y="21" width="216" height="20" rx="5" fill="#0f766e" fill-opacity="0.60"/><text x="710" y="35" text-anchor="middle" class="lt">agents</text></g>
+<g class="layer" style="animation-delay:1.41s"><rect class="top" x="602" y="21" width="216" height="20" rx="5" fill="#0f766e" fill-opacity="0.60"/><text x="710" y="35" text-anchor="middle" class="lt">agents</text></g>
 </svg>
