@@ -26,14 +26,14 @@ LAYERS = ["bits & gates", "assembly", "C & linking", "processes & memory",
           "networking", "compilers", "neural nets", "agents"]
 
 CARDS = [
-    ("wright", "A terminal coding agent on native function calling: file, "
-               "shell, web and MCP tools, skills, sub-agents.",
+    ("wright", "A coding agent for the terminal. It can call MCP tools, load "
+               "skills and hand work to sub-agents.",
      ["Python", "TypeScript", "MCP"]),
-    ("MangaTranslator", "Desktop workspace for translating manga: Tauri + React on a "
-                        "local image pipeline, with CBZ and EPUB import.",
+    ("MangaTranslator", "Translates whole manga volumes on your own machine. "
+                        "Drop in a CBZ or EPUB, get it back translated.",
      ["Tauri", "React", "Python"]),
-    ("ClipboardMate", "Lightweight macOS clipboard history manager with a sequential "
-                      "paste-queue HUD.",
+    ("ClipboardMate", "Clipboard history for macOS, plus a queue that pastes "
+                      "items one after another.",
      ["Swift", "macOS"]),
 ]
 
@@ -57,19 +57,14 @@ def banner(t):
 <style>
   .h {{ font: 700 40px {FONT}; fill: {t["text"]}; }}
   .s {{ font: 400 17px {FONT}; fill: {t["muted"]}; }}
-  .m {{ font: 500 15px {MONO}; fill: {t["accent"]}; }}
   .lt {{ font: 600 11.5px {MONO}; fill: {t["text"]}; }}
   .layer {{ animation: rise .5s ease-out backwards; }}
   @keyframes rise {{ from {{ opacity: 0; transform: translateY(10px); }} to {{ opacity: 1; transform: none; }} }}
-  .cur {{ animation: blink 1s steps(1) infinite; }}
-  @keyframes blink {{ 50% {{ opacity: 0; }} }}
 </style>
 <rect x="0.5" y="0.5" width="{w - 1}" height="{h - 1}" rx="14" fill="{t["bg"]}" stroke="{t["border"]}"/>
-<text x="44" y="96" class="h">Hi, I'm lffzdd</text>
-<text x="46" y="132" class="s">Learning bottom-up: start from first principles,</text>
-<text x="46" y="156" class="s">then build the thing from scratch.</text>
-<text x="46" y="198" class="m">$ make everything --from-scratch</text>
-<rect class="cur" x="343" y="185" width="9" height="17" fill="{t["accent"]}"/>
+<text x="44" y="108" class="h">lffzdd</text>
+<text x="46" y="146" class="s">I learn a thing by building it:</text>
+<text x="46" y="170" class="s">a C compiler, an epoll proxy, a coding agent.</text>
 {chr(10).join(layers)}
 </svg>
 '''

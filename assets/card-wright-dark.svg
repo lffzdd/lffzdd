@@ -9,6 +9,6 @@
 <rect x="22" y="26" width="4" height="22" rx="2" fill="#2dd4bf"/>
 <text x="34" y="44" class="t">wright</text>
 <text x="278" y="44" text-anchor="end" class="a">↗</text>
-<text x="22" y="78" class="d">A terminal coding agent on native</text><text x="22" y="99" class="d">function calling: file, shell, web</text><text x="22" y="120" class="d">and MCP tools, skills, sub-agents.</text>
+<text x="22" y="78" class="d">A coding agent for the terminal. It</text><text x="22" y="99" class="d">can call MCP tools, load skills and</text><text x="22" y="120" class="d">hand work to sub-agents.</text>
 <rect x="22" y="150" width="60" height="22" rx="11" fill="#1f2a30"/><text x="52.0" y="165" text-anchor="middle" class="p">Python</text><rect x="90" y="150" width="88" height="22" rx="11" fill="#1f2a30"/><text x="134.0" y="165" text-anchor="middle" class="p">TypeScript</text><rect x="186" y="150" width="39" height="22" rx="11" fill="#1f2a30"/><text x="205.5" y="165" text-anchor="middle" class="p">MCP</text>
 </svg>

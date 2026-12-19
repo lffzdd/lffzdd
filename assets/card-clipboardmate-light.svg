@@ -9,6 +9,6 @@
 <rect x="22" y="26" width="4" height="22" rx="2" fill="#0f766e"/>
 <text x="34" y="44" class="t">ClipboardMate</text>
 <text x="278" y="44" text-anchor="end" class="a">↗</text>
-<text x="22" y="78" class="d">Lightweight macOS clipboard history</text><text x="22" y="99" class="d">manager with a sequential paste-queue</text><text x="22" y="120" class="d">HUD.</text>
+<text x="22" y="78" class="d">Clipboard history for macOS, plus a</text><text x="22" y="99" class="d">queue that pastes items one after</text><text x="22" y="120" class="d">another.</text>
 <rect x="22" y="150" width="53" height="22" rx="11" fill="#ddf3ef"/><text x="48.5" y="165" text-anchor="middle" class="p">Swift</text><rect x="83" y="150" width="53" height="22" rx="11" fill="#ddf3ef"/><text x="109.5" y="165" text-anchor="middle" class="p">macOS</text>
 </svg>
