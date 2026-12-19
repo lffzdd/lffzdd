@@ -1,57 +1,63 @@
-## Hi, I'm lffzdd 👋
+<div align="center">
 
-I like to learn **bottom-up**: start from first principles and build things from scratch.
-These are my projects and study notes, grouped by field.
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg"><img src="assets/banner-light.svg" alt="Hi, I'm lffzdd. Learning bottom-up: start from first principles, then build the thing from scratch."></picture>
 
----
+<img src="https://img.shields.io/badge/C-A8B9CC?style=flat-square&logo=c&logoColor=white" alt="C"> <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python"> <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript"> <img src="https://img.shields.io/badge/Swift-F05138?style=flat-square&logo=swift&logoColor=white" alt="Swift"> <img src="https://img.shields.io/badge/Rust-000000?style=flat-square&logo=rust&logoColor=white" alt="Rust"> <img src="https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=white" alt="Linux">
+
+</div>
 
 ### ⭐ Projects
 
-| Project | Description |
-|---|---|
-| [wright](https://github.com/lffzdd/wright) | A coding agent for the terminal, built on native function calling, with file, shell, web, MCP tools, skills and sub-agents |
-| [MangaTranslator](https://github.com/lffzdd/MangaTranslator) | A desktop workspace for translating manga: Tauri + React UI on a local image-processing pipeline, with project management and CBZ/EPUB import |
-| [ClipboardMate](https://github.com/lffzdd/ClipboardMate) | A lightweight macOS clipboard history manager with a sequential paste queue |
+<p align="center">
+<a href="https://github.com/lffzdd/wright"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-wright-dark.svg"><img src="assets/card-wright-light.svg" alt="wright" width="32%"></picture></a>
+<a href="https://github.com/lffzdd/MangaTranslator"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-mangatranslator-dark.svg"><img src="assets/card-mangatranslator-light.svg" alt="MangaTranslator" width="32%"></picture></a>
+<a href="https://github.com/lffzdd/ClipboardMate"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-clipboardmate-dark.svg"><img src="assets/card-clipboardmate-light.svg" alt="ClipboardMate" width="32%"></picture></a>
+</p>
 
-### 🖥 Systems
+### 📚 Learning from scratch
 
-| Project | Description |
-|---|---|
-| [Compiler](https://github.com/lffzdd/Compiler) | A compiler for a subset of C, written in C: lexer → parser → semantic analysis → IR |
-| [ProxyWebServer](https://github.com/lffzdd/ProxyWebServer) | An HTTP/HTTPS proxy built on a single-threaded epoll loop and a connection state machine |
-| [CS](https://github.com/lffzdd/CS) | Exercises from *Computer Systems: A Programmer's Perspective*: assembly, linking, processes and signals, virtual memory, I/O, networking, concurrency |
-| [CSAPP-Lab](https://github.com/lffzdd/CSAPP-Lab) | CS:APP labs (Bomb Lab) |
+Study projects and notes, grouped by field. Click to expand.
 
-### 🧠 AI / Machine Learning
+<details>
+<summary><b>🖥 Systems</b> &nbsp;<sub>Compiler · ProxyWebServer · CS · CSAPP-Lab</sub></summary>
 
-| Project | Description |
-|---|---|
-| [DuckNet](https://github.com/lffzdd/DuckNet) | A reimplementation of DUCK-Net for polyp segmentation on Kvasir-SEG |
+- **[Compiler](https://github.com/lffzdd/Compiler)**: A compiler for a subset of C, written in C: lexer → parser → semantic analysis → IR
+- **[ProxyWebServer](https://github.com/lffzdd/ProxyWebServer)**: An HTTP/HTTPS proxy on a single-threaded epoll loop and a connection state machine
+- **[CS](https://github.com/lffzdd/CS)**: Exercises from *Computer Systems: A Programmer's Perspective*: assembly, linking, processes and signals, virtual memory, I/O, networking, concurrency
+- **[CSAPP-Lab](https://github.com/lffzdd/CSAPP-Lab)**: CS:APP labs (Bomb Lab)
 
-### 🌐 Web
+</details>
+<details>
+<summary><b>🧠 AI / Machine Learning</b> &nbsp;<sub>DuckNet</sub></summary>
 
-| Project | Description |
-|---|---|
-| [JSLearn](https://github.com/lffzdd/JSLearn) | JavaScript and Node.js: prototype chain, DOM, async, a hand-written CLI scaffold, Express + JWT |
-| [PsychTest](https://github.com/lffzdd/PsychTest) | Undergraduate thesis: an online psychological assessment site built with Flask |
+- **[DuckNet](https://github.com/lffzdd/DuckNet)**: A reimplementation of DUCK-Net for polyp segmentation on Kvasir-SEG
 
-### 📐 Math & Quant
+</details>
+<details>
+<summary><b>🌐 Web</b> &nbsp;<sub>JSLearn · PsychTest</sub></summary>
 
-| Project | Description |
-|---|---|
-| [ProbabilityTheory](https://github.com/lffzdd/ProbabilityTheory) | Visualizing probability in Python: binomial distribution, central limit theorem |
-| [Quantification](https://github.com/lffzdd/Quantification) | Learning quantitative trading from scratch: strategies, risk metrics, a backtesting engine |
+- **[JSLearn](https://github.com/lffzdd/JSLearn)**: JavaScript and Node.js: prototype chain, DOM, async, a hand-written CLI scaffold, Express + JWT
+- **[PsychTest](https://github.com/lffzdd/PsychTest)**: Undergraduate thesis: an online psychological assessment site built with Flask
 
-### 🔌 IoT
+</details>
+<details>
+<summary><b>📐 Math & Quant</b> &nbsp;<sub>ProbabilityTheory · Quantification</sub></summary>
 
-| Project | Description |
-|---|---|
-| [IoT](https://github.com/lffzdd/IoT) | An MQTT-based smart night light with separate device and server |
+- **[ProbabilityTheory](https://github.com/lffzdd/ProbabilityTheory)**: Visualizing probability in Python: binomial distribution, central limit theorem
+- **[Quantification](https://github.com/lffzdd/Quantification)**: Learning quantitative trading from scratch: strategies, risk metrics, a backtesting engine
 
----
+</details>
+<details>
+<summary><b>🔌 IoT</b> &nbsp;<sub>IoT</sub></summary>
+
+- **[IoT](https://github.com/lffzdd/IoT)**: An MQTT-based smart night light with separate device and server
+
+</details>
 
 ### 🚧 In progress
 
 - **rendering-from-scratch**: from the physics of light to rasterization and ray tracing
 - **transformer-from-scratch**: from autograd to a small GPT you can train
-- **rag-from-scratch**: building retrieval-augmented generation step by step
+- **rag-from-scratch**: retrieval-augmented generation, step by step
+
+<sub>Banner and cards are generated by <code>scripts/build.py</code>.</sub>
